@@ -1,0 +1,14 @@
+%pip install emoji
+%pip install plotly
+%pip install wordcloud
+import regex as re
+import pandas as pd
+import numpy as np
+import emoji
+import nltk
+import plotly.express as px
+from collections import Counter
+import matplotlib.pyplot as plt
+from PIL import Image
+from wordcloud import WordCloud, STOPWORDS, ImageColorGenerator
+%matplotlib inline
